@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Your Full Name">
+  <meta name="description" content="Striped Umbrella Spa Website - Contact Page">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - The Striped Umbrella</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="assets/images/su_banner.gif" alt="Striped Umbrella Banner">
+      <nav id="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content">
+      <h2>Contact Us</h2>
+      <form>
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fname">First Name:*</label>
+          <input type="text" id="fname" name="fname" required maxlength="25"><br><br>
+
+          <label for="lname">Last Name:*</label>
+          <input type="text" id="lname" name="lname" required maxlength="25"><br><br>
+
+          <label for="email">Email:*</label>
+          <input type="email" id="email" name="email" required maxlength="35"><br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40"></textarea><br><br>
+
+          <label for="ref">How did you hear about us?</label>
+          <select id="ref" name="ref">
+            <option value="website">Our website</option>
+            <option value="friends">Friends</option>
+            <option value="tv">TV Adv.</option>
+            <option value="other">Other</option>
+          </select><br><br>
+
+          <p>Would you like to receive updates?</p>
+          <input type="radio" id="yes" name="updates" value="yes" checked>
+          <label for="yes">Yes</label>
+          <input type="radio" id="no" name="updates" value="no">
+          <label for="no">No</label>
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Submit">
+      </form>
+
+      <h3>Find Us</h3>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.511046238053!2d-79.38318488450583!3d43.66771057912188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b34b9c7f71d0f%3A0x46b23f0f8ef56d1b!2sFour%20Seasons%20Hotel%20Toronto!5e0!3m2!1sen!2sca!4v1678201729395!5m2!1sen!2sca"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy">
+      </iframe>
+    </main>
+
+    <footer>
+      <p>
+        Copyright © 2023 ILAC and EFREI Paris – HTML-CSS major lab-work - 
+        created by: Biplov Kunwar - All rights reserved
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
